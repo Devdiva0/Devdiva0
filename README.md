@@ -1,10 +1,39 @@
-- 👋 Hi, I’m @Devdiva0
-- 👀 I’m interested in coding
-- 🌱 I’m currently working a project VitalSenses with my team member.
-- 💞️ I’m looking to collaborate on github
-- 📫 please connect with me on my email(devangidiva045@gmail.com)
+# 👋 Hey, I'm Devangi!
+### Part designer, part coder, fully curious ✨
+I'm a Computer Science and Engineering student who enjoys both sides of a screen: **how it looks** and **how it works**.
+I care about the person using it, so "it works" is only half the story. It should make sense too.
 
-<!---
-Devdiva0/Devdiva0 is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+## 🧠 What's in my toolbox?
+- 🎨 **Design brain:** user research, wireframes, prototypes and design systems, with Figma by my side
+- 💻 **Code brain:** Python, Java, SQL, HTML, CSS and JavaScript
+- 📱 **Also explored:** Android development with Kotlin
+- 🧩 **Under the hood:** DSA, OOP, DBMS, operating systems and networks
+
+## 🌸 A little about my nature
+- 🔍 Curious enough to ask, "But why?"
+- 💛 I like thinking about how people feel while using things
+- 🛠️ I enjoy turning ideas into something you can see and try
+- 🤝 Always open to learning and building with others
+
+## 😄 My two moods
+**While designing:** "Let me move this by just 2 pixels."
+**While coding:** "I changed nothing. Why did it stop working?"
+
+## 🔁 My favourite kind of loop
+```javascript
+while (curious) {
+  askWhy();
+  design();
+  code();
+  breakSomething(); // purely for learning, of course 👀
+  learn();
+}
+```
+
+**Exit condition:** Still searching... there's always something new to learn.
+
+## 📮 Let's connect
+Want to talk design, code or a fun idea?
+[Drop me a hello!](mailto:devangidiva045@gmail.com) 👋
+---
+✨ *Thanks for stopping by. May your code run and your pixels stay aligned!*
